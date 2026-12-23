@@ -1,0 +1,28 @@
+{
+  "name": "Pumpz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Pmpz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "PUMPZ",
+  "knobs": [
+    { "parameter": 1, "label": "Thresh" },
+    { "parameter": 2, "label": "Ratio" },
+    { "parameter": 25, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "Attack" },
+    { "parameter": 4, "label": "Release" },
+    { "parameter": 5, "label": "Output" }
+  ],
+  "file32": "VST/pumpz-arm32.so",
+  "file64": "VST/pumpz-arm64.so",
+  "description": "The budget rack compressor behind a thousand pumping house records, modelled from its circuit: two channels of compressor, limiter and gate with RMS or peak detection, hard or soft knee, stereo link and live LED rows. A ghost kick on the MPC's clock can drive the side chain, so anything pumps without a kick track. With a stock or modded VCA and a BENT page of eight circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "pumpz",
+  "kind": "effect",
+  "style": "dynamics",
+  "family": "Dynamics",
+  "tags": ["compressor", "limiter", "gate", "sidechain", "vintage", "drums", "house", "parallel"],
+  "clap": ["audio-effect", "compressor", "limiter", "gate", "stereo"],
+  "vst3": "Fx|Dynamics"
+}
